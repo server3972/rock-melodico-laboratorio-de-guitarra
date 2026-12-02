@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Diapasón de 8 cuerdas · Rock melódico</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111521;color:#f5f5ff;font:1rem/1.5 system-ui,sans-serif}main{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,3rem)}h1{font-size:clamp(2rem,6vw,3.65rem);line-height:1.02;margin:.25em 0}.eyebrow{color:#65eed2;font-size:.9rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.sub{color:#c4c9de}.panel{padding:clamp(.8rem,3vw,1.5rem);border-radius:1.1rem;background:#1c2234;border:1px solid #3a4362;margin:1.3rem 0}h2{margin:0 0 .75rem}.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:.7rem}label{display:block;font-weight:700}select,button{font:inherit;color:inherit;background:#29334f;border:1px solid #7582a7;border-radius:.6rem;padding:.55rem;width:100%;min-height:44px}button{width:auto;cursor:pointer;margin:.4rem 0}button:hover,select:hover{background:#364264}:focus-visible{outline:3px solid #65eed2;outline-offset:2px}.board{overflow:auto;margin-top:.8rem;border:1px solid #505974;border-radius:.7rem}table{width:100%;border-collapse:separate;border-spacing:0;text-align:center;white-space:nowrap}th,td{min-width:2.8rem;height:2.65rem;border-right:1px solid #55536b;border-bottom:1px solid #55536b;padding:.2rem}thead th,tbody th{background:#2c3854}tbody th{position:sticky;left:0;z-index:1;min-width:3.45rem}td{background:#27283b}td.open{background:#303550}td.marker,thead .marker{background:#36314a}td span{display:inline-flex;justify-content:center;align-items:center;min-width:2.2rem;padding:.2rem;border-radius:1rem;font-size:.85rem;font-weight:800}.root{background:#ff727e;color:#231015}.tone{background:#68e6c7;color:#102521}.other{color:#aeb6d1}.extra{color:#ffcc83}.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:1rem}.tips article{background:#252e45;padding:1rem;border-radius:.75rem}.tips h3{margin:0 0 .45rem}pre{border-radius:.5rem;background:#111724;padding:.65rem;overflow:auto;font-size:.9rem}.legend span{padding:.15rem .45rem;border-radius:.75rem;font-weight:bold}.meta{min-height:1.6em}.muted{color:#c4c9de}
+</style>
+<main>
+<header><div class="eyebrow">Rock melódico · Laboratorio de guitarra</div><h1>Diapasón de 8 cuerdas</h1><p class="sub">Empieza en Fa♯ menor. Usa las graves para el riff y deja cantar a las cuerdas de arriba.</p></header>
+<section class="panel" aria-labelledby="explorar"><h2 id="explorar">Explora las escalas</h2>
+<div class="controls">
+<label>Tonalidad <select id="key"></select></label>
+<label>Escala <select id="scale"></select></label>
+<label>Guitarra <select id="strings"><option value="6">6 cuerdas</option><option value="7">7 cuerdas</option><option value="8" selected>8 cuerdas</option></select></label>
+<label>Trastes <select id="zone"><option value="0">0–5</option><option value="5">5–9</option><option value="9">9–12</option><option value="12">12–24</option><option value="all">0–24</option></select></label>
+</div>
+<p><label><input type="checkbox" id="outside"> Mostrar notas fuera de la escala</label></p>
+<p id="summary" class="meta" aria-live="polite"></p>
+<p class="legend"><span class="root">★ Raíz</span> <span class="tone">Nota de escala</span> <span class="extra">7.ª y 8.ª graves</span></p>
+<div class="board" id="board" tabindex="0" aria-label="Diapasón desplazable"></div>
+<p class="muted">La 1.ª cuerda está arriba; la más grave, abajo. Si no caben todos los trastes, desliza a los lados. El 0 es cuerda al aire.</p>
+<button id="reset" type="button">Volver a la primera lección</button>
+</section>
+<section class="panel"><h2>Tutorial · Tu primera sesión de 10 minutos</h2>
+<div class="tips">
+<article><h3>1 · La escala en las graves</h3><p>A 60 BPM, una nota por clic. Alterna la púa abajo y arriba. Regresa en orden inverso. La última nota vuelve a ser Fa♯, una octava arriba.</p>
+<pre aria-label="Tablatura de Fa sostenido menor pentatónica">6 Mi |----------0-2-|
+7 Si |-----0-2------|
+8 Fa♯|0-3-----------|</pre>
+<p>Fa♯ · La · Si · Do♯ · Mi · Fa♯.</p></article>
+<article><h3>2 · Del grave al riff</h3><p>Toca juntas las dos cuerdas en cada columna. Para el <i>palm mute</i>, recarga ligeramente el canto de tu mano en las cuerdas junto al puente. Prueba dos golpes apagados y uno abierto.</p>
+<pre aria-label="Cuatro quintas en las cuerdas graves">7 Si |2---5---7---9--|
+8 Fa♯|0---3---5---7--|
+      F♯5 A5  B5  C♯5</pre></article>
+<article><h3>3 · Que suene melódico</h3><p>Sobre F♯5, toca este motivo en las cuerdas agudas. Deja un silencio y sostén el Fa♯ final con vibrato, en vez de llenar todo de notas.</p>
+<pre aria-label="Frase aguda con vibrato">1 Mi |---0---2~~~--|
+2 Si |2-------------|</pre><p>Compara Do♯–Mi–Fa♯. La nota final es la que da sensación de regreso.</p></article>
+<article><h3>4 · Prueba las relativas</h3><p>Cambia entre <b>Do mayor</b> y <b>La menor natural</b>: las posiciones no cambian, solo la raíz marcada. Haz lo mismo con <b>Do pentatónica mayor</b> y <b>La pentatónica menor</b>. Termina una frase en Do y la otra en La.</p></article>
+</div></section>
+<footer class="muted">Afinación estándar de 8 cuerdas, de grave a aguda: Fa♯ · Si · Mi · La · Re · Sol · Si · Mi. Esta página no necesita internet.</footer>
+</main>
+<script>
+"use strict";
+const names=["Do","Do♯","Re","Mi♭","Mi","Fa","Fa♯","Sol","La♭","La","Si♭","Si"];
+const scales={pmin:["Pentatónica menor",[0,3,5,7,10]],pmaj:["Pentatónica mayor",[0,2,4,7,9]],minor:["Menor natural",[0,2,3,5,7,8,10]],major:["Mayor natural",[0,2,4,5,7,9,11]],blues:["Blues menor",[0,3,5,6,7,10]],harm:["Menor armónica",[0,2,3,5,7,8,11]],dorian:["Dórica",[0,2,3,5,7,9,10]],phr:["Frigia dominante",[0,1,4,5,7,8,10]]};
+const tuning=[4,11,7,2,9,4,11,6], zones={"0":[0,5],"5":[5,9],"9":[9,12],"12":[12,24],all:[0,24]};
+const $=id=>document.getElementById(id);
+const pitch=(open,fret)=>(open+fret)%12;
+const keyNotes=(tonic,steps)=>steps.map(i=>pitch(tonic,i));
+const natural=["Do","Re","Mi","Fa","Sol","La","Si"], naturalPitch=[0,2,4,5,7,9,11];
+const degrees={pmin:[0,2,3,4,6],pmaj:[0,1,2,4,5],minor:[0,1,2,3,4,5,6],major:[0,1,2,3,4,5,6],blues:[0,2,3,4,4,6],harm:[0,1,2,3,4,5,6],dorian:[0,1,2,3,4,5,6],phr:[0,1,2,3,4,5,6]};
+function labelNote(n,t,scale){
+  const interval=(n-t+12)%12;
+  const degree=degrees[scale][scales[scale][1].indexOf(interval)];
+  if(degree===undefined)return names[n];
+  const root=natural.indexOf(names[t].replace(/[♯♭]/g,""));
+  const letter=(root+degree)%7, delta=(n-naturalPitch[letter]+18)%12-6;
+  return natural[letter]+(delta>0?"♯".repeat(delta):"♭".repeat(-delta));
+}
+function render(){
+  const tonic=Number($("key").value), sk=$("scale").value, [name,steps]=scales[sk], n=Number($("strings").value), [first,last]=zones[$("zone").value], show=$("outside").checked;
+  const notes=keyNotes(tonic,steps), labels=notes.map(i=>labelNote(i,tonic,sk)), marks=[3,5,7,9,12,15,17,19,21,24];
+  $("summary").textContent=names[tonic]+" · "+name+": "+labels.join(" · ");
+  let h='<table aria-label="Notas por cuerda y traste"><thead><tr><th scope="col">Cuerda</th>';
+  for(let f=first;f<=last;f++)h+='<th scope="col" class="'+(marks.includes(f)?'marker':'')+'">'+f+'</th>';
+  h+='</tr></thead><tbody>';
+  for(let s=0;s<n;s++){
+    h+='<tr><th scope="row" class="'+(s>=6?'extra':'')+'">'+(s+1)+' · '+names[tuning[s]]+'</th>';
+    for(let f=first;f<=last;f++){
+      const p=pitch(tuning[s],f), root=p===tonic, inScale=notes.includes(p), note=inScale?labelNote(p,tonic,sk):names[p];
+      h+='<td class="'+(f===0?'open':marks.includes(f)?'marker':'')+'">'+((inScale||show)?'<span class="'+(root?'root':inScale?'tone':'other')+'">'+(root?'★ ':'')+note+'</span>':'')+'</td>';
+    }
+    h+='</tr>';
+  }
+  $("board").innerHTML=h+'</tbody></table>';
+}
+$("key").innerHTML=names.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join("");
+$("scale").innerHTML=Object.entries(scales).map(([k,[n]])=>'<option value="'+k+'">'+n+'</option>').join("");
+for(const id of ["key","scale","strings","zone","outside"])$(id).addEventListener("change",render);
+function reset(){$("key").value="6";$("scale").value="pmin";$("strings").value="8";$("zone").value="0";$("outside").checked=false;render();$("board").scrollLeft=0;}
+$("reset").addEventListener("click",reset);reset();
+</script></html>
